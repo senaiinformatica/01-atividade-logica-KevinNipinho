@@ -1,7 +1,10 @@
 # arquivos que eu não quero subir para o github
 
-#Arquivos específicos
+# Arquivos específicos
 Satorugojo.png
 
 # Arquivos em diretorio especifico
 /banana
+
+# Extensoes proibidas
+*.exe
